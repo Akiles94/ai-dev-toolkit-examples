@@ -15,6 +15,7 @@ wrote, and what it cost. Nothing was edited, except local paths.
 | [demo](demo/) | `demo`, `aidt demo render` | The SHOP-40 branch | A narrated video of 1 min 20 s, its script, subtitles and PR text | $0.28 |
 | [qa](qa/) | `qa`, `aidt qa walk`; the fixes through the workflow | The SHOP-40 branch, passed by the reviewer | Pass 1 FAIL with three 🟡 and a note; SHOP-41 fixed them; pass 2 found one new 🟡 a fix brought; fixed too, pass 3 PASS | $1.44 (QA), $4.26 with the fixes |
 | [context](context/) | `aidt context check`, closing a block | A status that kept every block | A status 80 % shorter, one summary per block, session starts measured | $0.28 |
+| [retro](retro/) | `aidt retro`, `retro` | ai-dev-toolkit's 175 commits (git only); this repository with its workflow records | What went wrong and where it was caught; 5 and 4 proposals, mechanical checks first | $0.51 and $0.52 |
 
 All runs: Claude Code, model `claude-sonnet-5-5` (tier `balanced`); the first five on 2026-11-06 and
 07, the others on 2026-11-18. Costs are at API list prices; with a Claude subscription they

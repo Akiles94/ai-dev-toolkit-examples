@@ -1,0 +1,91 @@
+Retro · 128 commits
+
+Figures (n cases · source):
+  corrections without a test: 23 of 72 (32%) · n=72 · git history
+  corrections in a chain: 12 of 72 (17%) · n=72 · git history
+  corrections where a lesson existed: 0 of 72 (0%) · n=72 · rules and lessons files
+  corrected lines that had reached a release: 17 of 72 (24%) · n=72 · git tags
+  median age of corrected lines: 0 days · n=72 · git history
+
+Correction candidates (heaviest first):
+  20bd137 fix(qa): a walk reaches only qa.origins, a double tap is one, a walk's folder is its own · 128 lines, 0 days old · test · chain 2 · never left the branch
+  0ee580d refactor(demo): the steps a page file shares, in shared · 92 lines, 0 days old · test · reached a release
+  2ebb496 refactor(demo): the Playwright calls in shared, for a second browser flow; sync says when there is no agent · 79 lines, 0 days old · test · reached a release
+  cee2fa8 refactor(stack): extract the local stack checks · 89 lines, 0 days old · no test · never left the branch
+  542eaea fix(demo): the app stopped on Ctrl+C and on Windows, a dead start reported at once, the video's real length · 133 lines, 0 days old · test · never left the branch
+  1ff2f42 fix(qa): a walk ends when it is done; request goes through the proxy; *.localhost names · 33 lines, 0 days old · test · chain 4 · never left the branch
+  7d9b9c0 fix(qa): walks go through the proxy; a request shows a redirect; an interrupted walk's folder · 38 lines, 0 days old · test · chain 3 · never left the branch
+  77b07ea refactor: each command in its flow, cli.ts only composes · 112 lines, 0 days old · test · never left the branch
+  e832b23 refactor(demo): reading an agent's JSON file and the ignored output folder, in shared · 34 lines, 0 days old · no test · reached a release
+  3cda9ac chore(quality): apply the practices and static analysis to this repo · 97 lines, 5 days old · test · never left the branch
+  96b040f fix(qa): a cut answer fails, a dead tunnel is a 502, the start check only connects · 13 lines, 0 days old · test · chain 5 · never left the branch
+  71a1373 fix(walkthrough): merge small neighbouring layers and match mirrored test folders · 51 lines, 0 days old · test · never left the branch
+  ada90b3 fix(qa): a proxy the walk's browser goes through, refusing every host outside qa.origins · 25 lines, 0 days old · test · chain 2 · never left the branch
+  4735646 fix(demo): an app started in the background renders and is stopped; Ctrl+C while waiting for the app; a .gitignore only in a folder the render creates · 23 lines, 0 days old · test · chain 2 · never left the branch
+  0316ac8 refactor: organize the code by flow, with file names by role · 43 lines, 0 days old · test · never left the branch
+  b8572b7 fix(walkthrough, refiner): sections never exceed the limit; task folder named after the branch · 19 lines, 0 days old · test · chain 2 · never left the branch
+  738ab4e fix(context): imports of a configured file are followed; «Read first» paths before the why, links from the status's folder; # headings and a heavy preamble cut right · 36 lines, 0 days old · test · never left the branch
+  0d9b9d1 fix(demo): a failing start stops what it left in the background; a signal is a failure; detaching starts documented · 11 lines, 0 days old · test · chain 3 · never left the branch
+  e78749c fix(context): a # inside fenced code never cuts a file; paths with a line number kept; links from / at the root · 15 lines, 0 days old · test · chain 2 · never left the branch
+  a45b690 feat(sync): choose each agent's model in the config · 15 lines, 3 days old · test · reached a release
+  ac293c9 refactor(shared): one folder per subject · 29 lines, 0 days old · test · never left the branch
+  7197fca feat(add): install the refiner or the reviewer alone · 24 lines, 0 days old · test · never left the branch
+  770412f fix(clean): remove JSX and multi-line guide block comments · 23 lines, 5 days old · test · never left the branch
+  70858fd fix(demo): the start command only from the config, no curl for the agent, subtitle paths escaped for Windows · 16 lines, 0 days old · test · never left the branch
+  8063c28 fix(context): code fences read as CommonMark does; the reading list tested inside fences · 5 lines, 0 days old · test · chain 3 · never left the branch
+  40aa405 feat(demo): a select step for dropdowns · 14 lines, 0 days old · test · never left the branch
+  de8f90b feat(walkthrough): agent that walks a large PR section by section · 14 lines, 0 days old · test · never left the branch
+  f4e8526 style: fix biome lint and formatting · 9 lines, 0 days old · no test · never left the branch
+  aad7084 feat(sync): remove orphaned agent files, skip handoffs to missing agents · 11 lines, 0 days old · test · never left the branch
+  453e6d1 feat(add): say which kept files differ from this version's, and how to take it · 5 lines, 15 days old · test · reached a release
+  42498e7 feat(sync): add Claude Code adapter and sync --check · 8 lines, 0 days old · test · never left the branch
+  78a6b89 feat(add): copy nested product folders · 5 lines, 0 days old · no test · never left the branch
+  dc2fcca fix(sync): only remove files rendered from the synced agents folder · 7 lines, 0 days old · test · never left the branch
+  0abc8e2 fix(sync): export Tier for the Claude Code adapter, keep AgentContext private · 2 lines, 0 days old · no test · chain 2 · never left the branch
+  8730fa0 feat(qa): aidt qa walk <file> [--json] · 3 lines, 0 days old · test · reached a release
+  3b0a12f feat(context): aidt context check, what every session loads against a token budget · 3 lines, 13 days old · test · reached a release
+  42b6135 ci: report lint errors as annotations and run all checks · 4 lines, 0 days old · no test · never left the branch
+  b5977b9 ci: use npm ci and Node 24-based actions · 4 lines, 0 days old · no test · never left the branch
+  ba85153 fix(cli): finish the work after EPIPE, line endings aside in add, Playwright in CI · 5 lines, 0 days old · test · never left the branch
+  4f1c81c fix(qa): what a walk may reach, names in any text, own keys only · 5 lines, 0 days old · test · never left the branch
+  d36a2f6 fix(qa): as names who does one step; a page step on a person with no page stops · 5 lines, 0 days old · test · never left the branch
+  b136f14 feat(diff): report tooling config apart from production code · 5 lines, 0 days old · test · never left the branch
+  64a76ea fix(qa): an answered call is logged once when the browser drops its unread body · 1 lines, 0 days old · test · chain 4 · never left the branch
+  17d8dc1 fix: agents run aidt through npx, reviewer naming, diff with symlinks · 4 lines, 6 days old · test · never left the branch
+  53436a2 feat(qa): the plan check, installed with the QA and read by the planner · 2 lines, 0 days old · test · reached a release
+  7198883 feat(qa): the qa agent and its templates; aidt add qa · 2 lines, 14 days old · test · reached a release
+  0e4fe1e feat(demo): aidt demo render <script> [--sample] · 2 lines, 14 days old · test · reached a release
+  739107f feat(stack): aidt stack submit · 4 lines, 0 days old · test · never left the branch
+  b608358 fix(sync): keep Tier private until an adapter needs it · 2 lines, 0 days old · no test · never left the branch
+  23c71cb chore(release): 0.6.0 · 1 lines, 0 days old · no test · reached a release
+  1f21bff ci: npm audit of the published dependencies only · 1 lines, 14 days old · no test · reached a release
+  3eee8bc test(demo): a start that detaches cannot keep the CLI alive; docs: which start to use, exit 2 for an app that did not start · 3 lines, 0 days old · test · never left the branch
+  c891d32 chore(release): 0.5.0 · 1 lines, 10 days old · no test · reached a release
+  6f9f682 docs: the demo page with its example video, measured costs for demo, context and a second full workflow · 2 lines, 0 days old · no test · never left the branch
+  dd16237 chore(release): 0.4.0 · 1 lines, 0 days old · no test · reached a release
+  d73eeff chore(release): 0.3.0 · 1 lines, 1 days old · no test · reached a release
+  a6b770f docs: badges, one-minute reviewer demo, search keywords; release skips published versions · 2 lines, 0 days old · no test · never left the branch
+  a7b5427 chore(release): prepare 0.1.0 · 2 lines, 6 days old · no test · never left the branch
+  f0d722f feat(qa): play a walk in a real browser, one context per person · 2 lines, 0 days old · test · never left the branch
+  4b57eec feat(context): the context product, its practice and templates; builder and reviewer run the check · 1 lines, 14 days old · test · reached a release
+  6a54df6 feat(reviewer): rate code quality beyond bugs · 1 lines, 1 days old · test · reached a release
+  dc4fab8 fix(add): register structure only where its files exist · 1 lines, 0 days old · no test · never left the branch
+  146682f docs: walkthrough in README, design and changelog; version 0.2.0 · 1 lines, 0 days old · no test · never left the branch
+  b15c7c6 ci(release): drop setup-node registry-url so trusted publishing uses OIDC · 1 lines, 0 days old · no test · never left the branch
+  7b8523e chore(release): prepare 0.1.1 · 1 lines, 0 days old · no test · never left the branch
+  a9ec1f6 test: allow 60s per test for git-heavy tests on slow machines · 1 lines, 6 days old · no test · never left the branch
+  a8a59c7 refactor(stack): keep taskId private · 1 lines, 0 days old · no test · never left the branch
+  ee488bd style: format package.json as Biome expects · 1 lines, 0 days old · no test · never left the branch
+  cfe89c1 feat(structure): architect agent · 1 lines, 0 days old · test · never left the branch
+  8f8ea1f feat(structure): common rules and three levels · 1 lines, 0 days old · test · never left the branch
+  888eb28 feat(stack): aidt stack prepare · 1 lines, 0 days old · test · never left the branch
+  ad97725 feat(sync): render canonical agents for GitHub Copilot · 1 lines, 5 days old · test · never left the branch
+Chains: b608358 → 0abc8e2 · 71a1373 → b8572b7 · 738ab4e → e78749c → 8063c28 · 542eaea → 4735646 → 0d9b9d1 · d36a2f6 → 20bd137 → 7d9b9c0 → 1ff2f42 → 96b040f · d36a2f6 → 20bd137 → 7d9b9c0 → 64a76ea
+Not traceable (only add lines): 4
+  9d454bc fix(walkthrough): full guide comments and PR line numbers in findings
+  b6abc34 fix(builder): allow the project's test and check scripts
+  0aa39ef fix(reviewer): inherited quality problems are suggestions, not a FAIL
+  9ada328 fix(cli): stop quietly when the reader of the output goes away
+
+Blocks:
+Workflow records: none in this project, so review and cost per block are not available.

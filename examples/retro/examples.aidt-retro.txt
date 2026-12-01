@@ -1,0 +1,34 @@
+Retro · 34 commits
+
+Figures (n cases · source):
+  corrections without a test: 4 of 6 (67%) · n=6 · git history
+  corrections in a chain: 0 of 6 (0%) · n=6 · git history
+  corrections where a lesson existed: 1 of 6 (17%) · n=6 · rules and lessons files
+  median age of corrected lines: 0 days · n=6 · git history
+
+Correction candidates (heaviest first):
+  9294c30 examples(demo): demo.start in the config, the video rendered again with no tokens (1:20, its real length) · 14 lines, 0 days old · no test · never left the branch
+  c043ebf feat(SHOP-40): storefront page wiring · 3 lines, 0 days old · no test · never left the branch
+  920a964 fix(storefront): clear the cart message on filter change, add and remove · 3 lines, 0 days old · test · never left the branch
+  f5f37a5 fix(server): answer 400 INVALID_ITEM for non-object or unparsable item bodies · 2 lines, 12 days old · test · never left the branch · a lesson existed (AGENTS.md)
+  c162d97 chore: the qa and demo agents as released in AI Dev Toolkit 0.6.0 · 1 lines, 1 days old · no test · never left the branch
+  2d464d1 chore: the qa agent and templates as of the toolkit's fix · 1 lines, 0 days old · no test · never left the branch
+Chains: none
+Not traceable (only add lines): 2
+  8694974 fix(storefront): dock the cart at the bottom on phone widths
+  5549861 fix(storefront): fit three cart lines in the phone dock and show when the list scrolls
+
+Blocks:
+  feat-SHOP-40-storefront
+    Review passes: S1 1, S2 1, S3 1 · QA passes: 2
+    Findings: 4 qa medium, 1 qa note
+    No Claude Code session records for this repository under ~/.claude/projects: cost and model unknown.
+  fix-SHOP-41-storefront-qa-findings
+    Review passes: S1 1, S2 1, S3 1, S4 1 · QA passes: 1
+    Findings: none recorded
+    No Claude Code session records for this repository under ~/.claude/projects: cost and model unknown.
+
+Cost per defect, by the stage that caught it:
+  reviewer: 0 defects · not measured: no cost or no defects recorded for it
+  qa: 5 defects · not measured: no cost or no defects recorded for it
+  after-merge: 0 defects · not measured: a correction outside the workflow has no recorded cost
